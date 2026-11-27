@@ -1,0 +1,9 @@
+[package]
+name = "dcn-runtime"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Clock, logging, filesystem access and locking for DCN"
+
+[dependencies]
+dcn-base.workspace = true

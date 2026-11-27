@@ -1,0 +1,6 @@
+[package]
+name = "dcn-base"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Identifiers, integer measures, wire enums and protocol constants for DCN"

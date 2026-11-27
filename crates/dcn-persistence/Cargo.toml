@@ -1,0 +1,12 @@
+[package]
+name = "dcn-persistence"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Task and network-state persistence for DCN"
+
+[dependencies]
+dcn-base.workspace = true
+dcn-codec.workspace = true
+dcn-model.workspace = true
+dcn-runtime.workspace = true

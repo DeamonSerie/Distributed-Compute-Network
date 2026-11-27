@@ -1,0 +1,13 @@
+[package]
+name = "dcn-transport"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "TCP frame IO, connection registry, UDP discovery and link metrics for DCN"
+
+[dependencies]
+dcn-base.workspace = true
+dcn-codec.workspace = true
+dcn-protocol.workspace = true
+dcn-runtime.workspace = true
+pnet.workspace = true

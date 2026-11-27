@@ -1,0 +1,19 @@
+[package]
+name = "dcn-coordinator"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Coordinator process for DCN"
+
+[dependencies]
+dcn-auth.workspace = true
+dcn-base.workspace = true
+dcn-config.workspace = true
+dcn-metrics.workspace = true
+dcn-model.workspace = true
+dcn-persistence.workspace = true
+dcn-protocol.workspace = true
+dcn-runtime.workspace = true
+dcn-scheduler.workspace = true
+dcn-state.workspace = true
+dcn-transport.workspace = true

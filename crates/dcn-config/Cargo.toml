@@ -1,0 +1,11 @@
+[package]
+name = "dcn-config"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Configuration loading and command-line parsing for DCN"
+
+[dependencies]
+dcn-base.workspace = true
+dcn-codec.workspace = true
+dcn-runtime.workspace = true

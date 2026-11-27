@@ -1,0 +1,9 @@
+[package]
+name = "dcn-codec"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Hand-written big-endian binary and JSON codecs for DCN"
+
+[dependencies]
+dcn-base.workspace = true

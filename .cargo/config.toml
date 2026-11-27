@@ -1,0 +1,5 @@
+# headstart opt-in. See README.md ("Building with headstart") and
+# scripts/setup-headstart.sh. Harmless on stock toolchains: the flag is only
+# consumed by the patched cargo from the headstart tree.
+[unstable]
+headstart = true

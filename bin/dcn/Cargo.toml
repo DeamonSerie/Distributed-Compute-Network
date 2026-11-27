@@ -1,0 +1,14 @@
+[package]
+name = "dcn"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "DCN entry point"
+
+[dependencies]
+dcn-admin.workspace = true
+dcn-base.workspace = true
+dcn-config.workspace = true
+dcn-coordinator.workspace = true
+dcn-runtime.workspace = true
+dcn-worker.workspace = true

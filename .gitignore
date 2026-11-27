@@ -1,0 +1,5 @@
+# Zig code folder - excluded per request
+/DistributedComputeNetworking-main/
+
+# Build artifacts
+/target/

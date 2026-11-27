@@ -1,0 +1,62 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/dcn-base",
+    "crates/dcn-runtime",
+    "crates/dcn-codec",
+    "crates/dcn-model",
+    "crates/dcn-protocol",
+    "crates/dcn-config",
+    "crates/dcn-state",
+    "crates/dcn-scheduler",
+    "crates/dcn-persistence",
+    "crates/dcn-metrics",
+    "crates/dcn-auth",
+    "crates/dcn-transport",
+    "crates/dcn-coordinator",
+    "crates/dcn-worker",
+    "crates/dcn-admin",
+    "bin/dcn",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[workspace.dependencies]
+dcn-base = { path = "crates/dcn-base" }
+dcn-runtime = { path = "crates/dcn-runtime" }
+dcn-codec = { path = "crates/dcn-codec" }
+dcn-model = { path = "crates/dcn-model" }
+dcn-protocol = { path = "crates/dcn-protocol" }
+dcn-config = { path = "crates/dcn-config" }
+dcn-state = { path = "crates/dcn-state" }
+dcn-scheduler = { path = "crates/dcn-scheduler" }
+dcn-persistence = { path = "crates/dcn-persistence" }
+dcn-metrics = { path = "crates/dcn-metrics" }
+dcn-auth = { path = "crates/dcn-auth" }
+dcn-transport = { path = "crates/dcn-transport" }
+dcn-coordinator = { path = "crates/dcn-coordinator" }
+dcn-worker = { path = "crates/dcn-worker" }
+dcn-admin = { path = "crates/dcn-admin" }
+
+# libpnet 0.35.0 supplies the datalink/packet/transport layers used for UDP node
+# discovery and live link metrics. The source tree vendored at
+# DistributedComputeNetworking-main/libpnet-0.35.0 is the same release, but it
+# carries an internal `deny(warnings)` that no longer compiles against current
+# rustc, so the crates.io pin is used instead (external deps get capped lints).
+pnet = "0.35.0"
+
+# Incremental compilation is disabled on purpose: the headstart toolchain has a
+# documented panic on warm incremental rebuilds
+# (headstart/docs/ice-early-metadata-svh.md, "early and full metadata disagree
+# on the SVH"). Cold builds are what headstart accelerates anyway.
+[profile.dev]
+incremental = false
+
+[profile.test]
+incremental = false
+
+[profile.release]
+incremental = false

@@ -1,0 +1,11 @@
+[package]
+name = "dcn-protocol"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Frozen v1 DCN wire protocol: messages, serialization, framing"
+
+[dependencies]
+dcn-base.workspace = true
+dcn-codec.workspace = true
+dcn-model.workspace = true
